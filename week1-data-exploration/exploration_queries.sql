@@ -1,0 +1,16 @@
+SELECT COUNT(*) AS total_tracks FROM track;
+SELECT COUNT (*) AS total_employee FROM employee;
+SELECT COUNT (*) AS total_album FROM album;
+SELECT COUNT (*) AS total_artist FROM artist;
+SELECT COUNT (*) AS total_customer FROM customer;
+SELECT COUNT (*) AS total_genre FROM genre;
+SELECT COUNT (*) AS total_invoice FROM invoice;
+SELECT COUNT (*) AS total_invoice_line FROM invoice_line;
+SELECT COUNT (*) AS total_media_type FROM media_type;
+SELECT COUNT (*) AS total_playlist FROM playlist;
+SELECT COUNT (*) AS total_playlist_track FROM playlist_track;
+SELECT MIN (total) AS min_invoice, MAX (total) AS max_invoice, AVG (total) AS avg_invoice FROM invoice;
+SELECT MIN (invoice_date) AS earliest_invoice, MAX (invoice_date) AS latest_invoice FROM invoice;
+SELECT MIN (bytes) AS smallest_file, MAX (bytes) AS largest_file FROM track;
+SELECT COUNT (*) AS total_tracks, COUNT (composer) AS tracks_with_composer FROM track;
+SELECT COUNT (*) AS total_customers, COUNT (phone) AS with_phone, COUNT (fax) AS with_fax, COUNT (company) AS with_company FROM customer;
